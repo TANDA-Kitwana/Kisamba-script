@@ -28,7 +28,7 @@ Position	Technical Identifier
 
 3. Nezazi — 26 Characters
 
-The 26 Nezazi characters are recorded in their original order, from left to right and row by row.
+The 26 Nezazi characters are presented in a provisional visual arrangement. In the current reference illustration, they are displayed in columns, read from top to bottom within each column. This arrangement is not permanent and does not establish the official sequence of the characters.
 
 Position	Technical Identifier
 1	KSM010
